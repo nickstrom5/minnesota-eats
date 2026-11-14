@@ -1,0 +1,53 @@
+{
+ "schema": 2,
+ "version": "2026-11-06.1",
+ "records_through": "2026-11-06",
+ "min_app_build": 1,
+ "files": {
+  "detail-arrowhead-north-shore": {
+   "path": "detail-arrowhead-north-shore-5ebc002b4074.json",
+   "sha256": "5ebc002b407448e2ff8de4ecb1f6dd9de737813c53558449fb9b34f119b81eea",
+   "bytes": 44436
+  },
+  "detail-central-minnesota": {
+   "path": "detail-central-minnesota-d53ed6c1fcf1.json",
+   "sha256": "d53ed6c1fcf1b9903d5cdad265a91c08e569b3232ea7e52950ff3bde0c50369f",
+   "bytes": 94940
+  },
+  "detail-lakes-northwest": {
+   "path": "detail-lakes-northwest-4fae04b81033.json",
+   "sha256": "4fae04b81033962a6a586eee5d56e812d485e073026aee84a563f23d65d26fa2",
+   "bytes": 55893
+  },
+  "detail-prairie-southwest": {
+   "path": "detail-prairie-southwest-81b2d9de87f1.json",
+   "sha256": "81b2d9de87f173a818f765605fa6d20b2b5937e54fa074d42f144153bda484da",
+   "bytes": 16307
+  },
+  "detail-southern-minnesota": {
+   "path": "detail-southern-minnesota-746a0e76dc8a.json",
+   "sha256": "746a0e76dc8a213324b2478c789ab72b026e29dc97e46001e43ec80a22919aa0",
+   "bytes": 95641
+  },
+  "detail-twin-cities": {
+   "path": "detail-twin-cities-906851eab915.json",
+   "sha256": "906851eab915dbdcdabfccbb2d19b60676f6cc925fdb69da332f8b287da575bf",
+   "bytes": 657899
+  },
+  "places": {
+   "path": "places-32b5bc59d2a5.json",
+   "sha256": "32b5bc59d2a52b43af42ffe901d5cdaff8a79ba1ee3a97af451259ec1c04d3ff",
+   "bytes": 1823596
+  },
+  "state": {
+   "path": "state-f078e03c9f71.json",
+   "sha256": "f078e03c9f711842f3aa345342757b67895e579ae26dd5fee84e8bb4330e7c4d",
+   "bytes": 16464
+  }
+ },
+ "counts": {
+  "places": 10814,
+  "restaurants": 10238,
+  "bytes": 2805176
+ }
+}
